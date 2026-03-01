@@ -1,0 +1,54 @@
+{
+  "name": "RedStatueDefendersSandbox",
+  "tree": {
+    "$className": "DataModel",
+    "ServerScriptService": {
+      "$className": "ServerScriptService",
+      "EntitySpawner": {
+        "$path": "src/ServerScriptService/EntitySpawner.server.lua"
+      },
+      "CombatSystem": {
+        "$path": "src/ServerScriptService/CombatSystem.server.lua"
+      }
+    },
+    "ReplicatedStorage": {
+      "$className": "ReplicatedStorage",
+      "Modules": {
+        "$className": "Folder",
+        "StatLevels": {
+          "$path": "src/ReplicatedStorage/Modules/StatLevels.lua"
+        },
+        "EntityConfig": {
+          "$path": "src/ReplicatedStorage/Modules/EntityConfig.lua"
+        },
+        "StatSystem": {
+          "$path": "src/ReplicatedStorage/Modules/StatSystem.lua"
+        }
+      },
+      "Events": {
+        "$className": "Folder",
+        "SpawnEntity": {
+          "$className": "RemoteEvent"
+        }
+      }
+    },
+    "StarterGui": {
+      "$className": "StarterGui",
+      "MainGUI": {
+        "$className": "ScreenGui",
+        "GUIInit": {
+          "$path": "src/StarterGui/GUIInit.client.lua"
+        }
+      }
+    },
+    "Workspace": {
+      "$className": "Workspace",
+      "SpawnPoints": {
+        "$className": "Folder"
+      },
+      "Entities": {
+        "$className": "Folder"
+      }
+    }
+  }
+}
